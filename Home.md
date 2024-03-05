@@ -109,7 +109,7 @@ UML'S de estados:
 
 ![EstadosPlayer](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/321cb73d-3047-4cab-bb2c-09d29a0962d8)
 
-![EstadosEscenas](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/0a6ed32a-de13-41a0-ad60-73bea607a6af)
+![EstadosEscenas](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/75d0e2e8-d026-470b-a724-61c50783365f)
 
 
 
