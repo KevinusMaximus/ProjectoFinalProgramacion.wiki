@@ -97,3 +97,8 @@ DirectX: Versión 10
 Red: Conexión de banda ancha a Internet
 Almacenamiento: 15 MB de espacio disponible
 
+UML'S de estados:
+
+![image](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/e6d8bfd0-a90e-4dcb-8d5d-79cbe8c06922)
+
+
