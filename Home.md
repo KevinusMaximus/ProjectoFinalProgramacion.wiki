@@ -99,6 +99,17 @@ Almacenamiento: 15 MB de espacio disponible
 
 UML'S de estados:
 
-![image](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/e6d8bfd0-a90e-4dcb-8d5d-79cbe8c06922)
+![EstadosEnemigoDis](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/ea1a9371-84de-4b22-8f24-1654e4c1bc65)
+
+![EstadosEnemigoFant](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/045482de-993a-490c-aa7e-2d5b9461071a)
+
+![EstadosEnemigoOgro](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/cfe5f60f-fec9-41dd-bc3d-1a1d8609c874)
+
+![EstadosGenerador](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/7770d64a-498b-4b77-8aca-7b97975baf34)
+
+![EstadosPlayer](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/321cb73d-3047-4cab-bb2c-09d29a0962d8)
+
+![EstadosEscenas](https://github.com/KevinusMaximus/ProjectoFinalProgramacion/assets/125077135/70da504b-33d8-4859-af0a-191ada633039)
+
 
 
